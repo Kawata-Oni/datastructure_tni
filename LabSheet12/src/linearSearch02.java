@@ -2,7 +2,7 @@ import java.util.LinkedList;
 import java.util.Random;
 import java.util.Scanner;
 
-public final class linearSearch02 {
+public final class LinearSearch02 {
 
 	public static void main(String[] args) {
 		Scanner scan = new Scanner(System.in);

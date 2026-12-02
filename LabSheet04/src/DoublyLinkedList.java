@@ -69,7 +69,8 @@ public class DoublyLinkedList {
 	// Method for deleting the last node
 	public void remove() {
 		if (head != null) {  // check if the list is NOT empty list
-			if (head.next == null) {  // check if the list has only 1 node -> make the list to empty list
+			if (head.next == null) {
+				// check if the list has only 1 node -> make the list to empty list
 				head = null;
 				tail = null;
 			} else {
@@ -83,7 +84,8 @@ public class DoublyLinkedList {
 	// Method for deleting at the beginning and specific position
 	public void remove(int position) {
 		if (head != null) {  // check if the list is NOT empty list
-			if (head.next == null) {  // check if the list has only 1 node -> make the list to empty list
+			if (head.next == null) { 
+				// check if the list has only 1 node -> make the list to empty list
 				head = null;
 				tail = null;
 			} else if (position == 0) {

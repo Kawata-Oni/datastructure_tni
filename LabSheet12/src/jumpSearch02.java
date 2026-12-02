@@ -3,7 +3,7 @@ import java.util.LinkedList;
 import java.util.Random;
 import java.util.Scanner;
 
-public class jumpSearch02 {
+public class JumpSearch02 {
 
     public static void main(String[] args) {
         // สร้าง LinkedList ชื่อ nums และกำหนดค่าเริ่มต้นจาก random_initial()

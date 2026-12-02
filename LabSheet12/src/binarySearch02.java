@@ -3,7 +3,7 @@ import java.util.LinkedList;
 import java.util.Random;
 import java.util.Scanner;
 
-public class binarySearch02 {
+public class BinarySearch02 {
 
     public static void main(String[] args) {
         LinkedList<Integer> nums = random_initial();

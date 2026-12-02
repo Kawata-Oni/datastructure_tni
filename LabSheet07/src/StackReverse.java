@@ -19,7 +19,7 @@ public class StackReverse {
 
         String reversed = "";
         while (!stack.isEmpty()) {
-            reversed = reversed + stack.pop(); // หรือจะใช้ reversed += stack.pop(); ก็ได้ครับ
+            reversed = reversed + stack.pop(); // หรือจะใช้ reversed += stack.pop();
         }
         
         return reversed;
